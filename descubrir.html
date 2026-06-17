@@ -1,0 +1,431 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Magia & Contos - Descubra a Magia</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Quicksand:wght@500;600&family=Nunito+Sans:wght@800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&family=Quicksand:wght@100..900&display=swap" rel="stylesheet"/>
+<!-- Scripts -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error-container": "#93000a",
+                    "surface": "#f8f9ff",
+                    "surface-container-high": "#e5e8f2",
+                    "primary-container": "#f49097",
+                    "on-surface-variant": "#544243",
+                    "on-primary-fixed-variant": "#792e36",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#754f8a",
+                    "on-primary": "#ffffff",
+                    "background": "#f8f9ff",
+                    "surface-container-low": "#f0f3fd",
+                    "inverse-primary": "#ffb2b6",
+                    "surface-container-highest": "#dfe2ec",
+                    "error-container": "#ffdad6",
+                    "on-primary-container": "#702730",
+                    "on-background": "#181c23",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-container": "#6d4781",
+                    "on-secondary-fixed": "#2d0841",
+                    "inverse-surface": "#2c3138",
+                    "tertiary-fixed": "#7af7e2",
+                    "surface-variant": "#dfe2ec",
+                    "surface-tint": "#96454c",
+                    "secondary-container": "#e9bcfe",
+                    "inverse-on-surface": "#edf0fa",
+                    "on-tertiary-container": "#004941",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#5adbc6",
+                    "error": "#ba1a1a",
+                    "secondary-fixed-dim": "#e3b6f8",
+                    "primary-fixed": "#ffdadb",
+                    "on-surface": "#181c23",
+                    "on-error": "#ffffff",
+                    "tertiary": "#006b5e",
+                    "primary": "#96454c",
+                    "outline": "#877273",
+                    "tertiary-container": "#39c0ad",
+                    "secondary-fixed": "#f5d9ff",
+                    "surface-dim": "#d7dae4",
+                    "primary-fixed-dim": "#ffb2b6",
+                    "on-tertiary-fixed": "#00201c",
+                    "outline-variant": "#d9c1c1",
+                    "surface-bright": "#f8f9ff",
+                    "on-primary-fixed": "#3f020e",
+                    "surface-container": "#ebeef8",
+                    "on-secondary-fixed-variant": "#5c3870",
+                    "on-tertiary-fixed-variant": "#005047"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "20px",
+                    "md": "24px",
+                    "base": "8px",
+                    "xs": "4px",
+                    "sm": "12px",
+                    "xl": "80px",
+                    "margin-desktop": "64px",
+                    "margin-mobile": "16px",
+                    "lg": "48px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "body-md": ["Quicksand"],
+                    "label-bold": ["Nunito Sans"],
+                    "story-text": ["Quicksand"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "body-lg": ["Quicksand"],
+                    "display-lg-mobile": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "500"}],
+                    "label-bold": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "800"}],
+                    "story-text": ["22px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-lg": ["20px", {"lineHeight": "30px", "fontWeight": "500"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Quicksand', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .magical-glow {
+            filter: drop-shadow(0 0 10px rgba(244, 144, 151, 0.4));
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(150, 69, 76, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-[0px_8px_16px_rgba(244,144,151,0.15)]">
+<div class="flex items-center gap-8">
+<span class="font-headline-md text-headline-md text-primary dark:text-primary-container tracking-tight">Magia & Contos</span>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="/index.html">Início</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="/biblioteca.html">Biblioteca</a>
+<a class="text-primary dark:text-primary-fixed-dim border-b-2 border-primary font-bold pb-1" href="/descubrir.html">Maggia</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Categorias</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex items-center bg-surface-container-low rounded-full px-4 py-2 border border-outline-variant/30">
+<span class="material-symbols-outlined text-on-surface-variant mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-md font-body-md w-48" placeholder="Buscar histórias..." type="text"/>
+</div>
+<button class="material-symbols-outlined text-on-surface-variant p-2 hover:bg-surface-container-high rounded-full transition-colors">notifications</button>
+<button class="material-symbols-outlined text-on-surface-variant p-2 hover:bg-surface-container-high rounded-full transition-colors">settings</button>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container cursor-pointer hover:scale-105 transition-transform">
+<img alt="Avatar do Usuário" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLb_sLqPdgFXJfOcHNk3ef0GH1x5sPLM37bl1WArUzXK3ro8_s4bMTQMhA_Fu3rTxQG2As8LeWmAAWNlcFQaXHRFN05kJU3NZTA9BfQf-0jqgSsrnKhERYR5bOrXi5q1JLNCgbid2obKTtQ8z8Iaz7WcWE5q_qViHO3IaGq5igig3_LohIYt6VBecmWgnTw7L2y8WZ3c7akVi1rwfFaezrDA75yrGZ0zTAj1R6uHDkF8H_uyHAQl251EG_hpS9qJuahDcatF1DjD3x"/>
+</div>
+</div>
+</nav>
+<!-- SideNavBar -->
+<aside class="hidden lg:flex flex-col h-screen fixed left-0 top-0 pt-24 pb-8 space-y-4 bg-surface-container-low dark:bg-surface-container-highest w-64 rounded-r-lg shadow-md shadow-secondary/5 z-40">
+<div class="px-6 mb-4">
+<div class="flex items-center gap-3 mb-2">
+<div class="w-12 h-12 bg-secondary-container rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div>
+<p class="font-headline-md text-primary text-xl">Meu Mundo</p>
+<p class="text-xs text-on-surface-variant opacity-70">Continue lendo...</p>
+</div>
+</div>
+</div>
+<nav class="flex-1 flex flex-col gap-1">
+<a class="flex items-center gap-3 bg-secondary-container text-on-secondary-container rounded-full px-4 py-3 mx-2 font-label-bold text-label-bold" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+                Explorar
+            </a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-full px-4 py-3 mx-2 font-label-bold text-label-bold" href="#">
+<span class="material-symbols-outlined">favorite</span>
+                Favoritos
+            </a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-full px-4 py-3 mx-2 font-label-bold text-label-bold" href="#">
+<span class="material-symbols-outlined">history</span>
+                Histórico
+            </a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-full px-4 py-3 mx-2 font-label-bold text-label-bold" href="#">
+<span class="material-symbols-outlined">military_tech</span>
+                Desafios
+            </a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-full px-4 py-3 mx-2 font-label-bold text-label-bold" href="#">
+<span class="material-symbols-outlined">location_on</span>
+                Perto de Mim
+            </a>
+</nav>
+<div class="px-4 mt-auto">
+<button class="w-full bg-primary text-on-primary font-label-bold text-label-bold py-4 rounded-xl flex items-center justify-center gap-2 shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined">add_circle</span>
+                Novo Conto
+            </button>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="lg:ml-64 pt-24 min-h-screen">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop py-8">
+<!-- Header Area -->
+<header class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div class="space-y-2">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary tracking-tight">Descubra a Magia</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Explore novos mundos e personagens inesquecíveis.</p>
+</div>
+<!-- Mobile Search Fallback & Filter Controls -->
+<div class="flex items-center gap-4">
+<div class="relative flex-1 md:hidden">
+<input class="w-full pl-10 pr-4 py-3 rounded-full bg-white border-2 border-primary-container/20 focus:border-primary outline-none text-body-md font-body-md" placeholder="Procurar contos..." type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-primary">search</span>
+</div>
+</div>
+</header>
+<!-- Featured Story (Asymmetric Layout) -->
+<section class="mb-16">
+<div class="relative group overflow-hidden rounded-xl bg-white shadow-[0px_8px_16px_rgba(244,144,151,0.15)] flex flex-col md:flex-row h-auto md:h-[400px]">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-tertiary-container text-on-tertiary-container px-4 py-1 rounded-full font-label-bold text-label-bold shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                            Destaque
+                        </span>
+</div>
+<div class="w-full md:w-1/2 h-64 md:h-full relative overflow-hidden">
+<img alt="Featured Story Cover" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A magical glowing tree in the middle of a dark whimsical forest, illuminated by floating golden orbs and bioluminescent mushrooms. The style is dreamlike and soft with pastel pink and turquoise highlights. 3D rendered style with gentle ambient occlusion and high detail for children storybook aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbyeOQtZ9NtZq0mvPs19ceRXrcAwg8va8CnQ5a_-u28t8YXQ-2lelAQtQRjFfHOobO8LZx9w0yQ3fJmkNnPk13NA60NHqfsrBn9rjT2Dcorbg20ItmQU2lmRSvkVRTloHQ9ph-7JEtv69KCZQgzAdPcz41kSQNPGKay2mM8LXZNXLlbMW-R7XoCxCYVQD_qHWcCLSB97iQ34U-ZE_G3XR0Q3vMXosYNmcIGl1OXAKxOdp7wyVSI-QKHpkrfTbQ0lN358zFMK2a1Ywz"/>
+</div>
+<div class="w-full md:w-1/2 p-8 md:p-12 flex flex-col justify-center bg-gradient-to-br from-white to-primary-fixed/10">
+<h2 class="font-display-lg text-display-lg-mobile md:text-[36px] text-primary mb-4 leading-tight">O Mistério da Árvore Suspirante</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 line-clamp-3">Acompanhe a pequena Luna em uma jornada mágica para descobrir por que a árvore mais antiga do bosque está tão triste ultimamente. Uma aventura sobre empatia e natureza.</p>
+<div class="flex items-center gap-6 mb-8">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star_half</span>
+<span class="ml-2 font-bold text-on-surface">4.8</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined">schedule</span>
+<span class="font-body-md text-body-md">12 min de leitura</span>
+</div>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-on-primary px-8 py-4 rounded-full font-headline-md text-headline-md self-start transition-all hover:scale-105 active:scale-95 shadow-lg shadow-primary/20">
+                            Ler Agora
+                        </button>
+</div>
+</div>
+</section>
+<!-- Filters -->
+<section class="mb-10 overflow-x-auto no-scrollbar">
+<div class="flex items-center gap-4 pb-2 min-w-max">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-bold text-label-bold transition-all shadow-md shadow-primary/20">Tudo</button>
+<button class="bg-white hover:bg-primary-fixed border border-primary-container/30 text-on-surface-variant px-6 py-2 rounded-full font-label-bold text-label-bold transition-all">Nuevos Cuentos</button>
+<button class="bg-white hover:bg-primary-fixed border border-primary-container/30 text-on-surface-variant px-6 py-2 rounded-full font-label-bold text-label-bold transition-all">Criaturas</button>
+<button class="bg-white hover:bg-primary-fixed border border-primary-container/30 text-on-surface-variant px-6 py-2 rounded-full font-label-bold text-label-bold transition-all">Espaço</button>
+<button class="bg-white hover:bg-primary-fixed border border-primary-container/30 text-on-surface-variant px-6 py-2 rounded-full font-label-bold text-label-bold transition-all">Natureza</button>
+<button class="bg-white hover:bg-primary-fixed border border-primary-container/30 text-on-surface-variant px-6 py-2 rounded-full font-label-bold text-label-bold transition-all">Amizade</button>
+</div>
+</section>
+<!-- Story Grid (Bento Style) -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Story Card 1 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-[0px_8px_16px_rgba(244,144,151,0.15)] border border-primary-container/10 group hover:translate-y-[-8px] transition-all duration-300">
+<div class="h-56 overflow-hidden relative">
+<img alt="The Friendly Dragon" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A cute baby dragon with iridescent scales playing with a group of diverse forest animals. The lighting is soft and warm, reminiscent of a golden hour sunset in a lush magical glade. Soft textures and gentle pastel colors dominate the scene, creating a safe and inviting atmosphere for children." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6MPT7VTXrrBnKgYRRXs7UUd-IU09gmTrRYyCU-nOp8ApSWpn_frTMPaET7dWCJGYVH8e-7-jqc71ZFhQkK3kZuTRETEzVZ_nMbVLpVo_onnILYDdK3gYFJfa5gHianTG0eF0XQ_t3rZ18UFTUwzmbVoSdjV1S0fkhBxQSqyUgssSpz9j1kBdQhK0HMTRaEpn-iQG6X5S_ATbCDy0-LWFos5bvZix5B7D08k1OJBvvvllkqCW7MHHFm-9ZcgQJFHb4WOiBFuYHirgC"/>
+<div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-secondary font-bold text-sm shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+                            4.9
+                        </div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-xs font-label-bold text-label-bold text-secondary uppercase tracking-wider">Aventura</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">O Dragão das Nuvens</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">Nero não cospe fogo, ele sopra nuvens de algodão doce! Uma história sobre ser diferente.</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-on-surface-variant/60 font-medium">#Criaturas</span>
+<button class="text-primary font-bold hover:underline flex items-center gap-1">
+                                Ler agora <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Story Card 2 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-[0px_8px_16px_rgba(244,144,151,0.15)] border border-primary-container/10 group hover:translate-y-[-8px] transition-all duration-300">
+<div class="h-56 overflow-hidden relative">
+<img alt="Space Adventure" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A small white kitten in a miniature astronaut suit floating gently inside a spaceship made of cardboard boxes and sparkles. The window shows a galaxy filled with stars that look like colorful gems and planets shaped like cupcakes. Soft whimsical illustration style with high-key lighting and vibrant turquoise and violet palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByurzJD6UBjFl2gt3Vpx2rilSPMr4sMxrPEYffRXrqd_4uN7XRD_u4alJzvGZ_cjCktA2yqmQ-AryELuZGpkyj5pg_elfIiyw9A1Jo8kDlLvs2RS-Q7P0je2SzkEsXEXYt34P2cXLzuMM511Y1HvtjhrCFJ9cbXlmtLkGzA7NoQrDBg4aBWCkvVhBw7HGYznVkut5srrgRsy-wVWG_WL4WnzPz_SBlSDN2pyxsbY6JG8EAxwR-ZOXhz_rYq1kQ-Ixz6Metg2VOHtrs"/>
+<div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-secondary font-bold text-sm shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+                            4.7
+                        </div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-xs font-label-bold text-label-bold text-secondary uppercase tracking-wider">Fantasia</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Gatos Astronautas</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">Explorando planetas de queijo e estrelas de açúcar em uma nave espacial mágica.</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-on-surface-variant/60 font-medium">#Espaço</span>
+<button class="text-primary font-bold hover:underline flex items-center gap-1">
+                                Ler agora <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Story Card 3 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-[0px_8px_16px_rgba(244,144,151,0.15)] border border-primary-container/10 group hover:translate-y-[-8px] transition-all duration-300">
+<div class="h-56 overflow-hidden relative">
+<img alt="Deep Sea Tales" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A friendly blue whale swimming through an underwater kingdom made of glowing coral and translucent jelly-fish like lanterns. The water is a brilliant turquoise, and the whale has patterns of stars on its back. Artistic style is a mix of watercolor and digital matte painting with a very soft-tactile and magical feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkphCTphK6kplFfAwm3dF4acrvI5RTFZB5ROYP61PfhhMRg6fXKRoB8L_D3oVWkvUh-yOEykk4IgBp7qxrIxUo0PWKkMI7A6W6tUrM9WxtdlTLCnu_ZSH4XsbzPZ_x1rrVSOHOn_qLJDKbi3gj4_zI_pvX2byuQqenRXVilvfZ3rGgXzN-9fxcMjWQJax9KoUhdH7KmYvnTwJeUHvds2HeHdI8U5KFEvcHtvlHIWRFQZfmayGpO8L678kOxEchRfI0T1GsPPCT-fs9"/>
+<div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-secondary font-bold text-sm shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+                            5.0
+                        </div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-xs font-label-bold text-label-bold text-secondary uppercase tracking-wider">Natureza</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">A Baleia Estrelada</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">Nas profundezas do oceano, uma baleia carrega o brilho das estrelas para iluminar o fundo do mar.</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-on-surface-variant/60 font-medium">#Magia</span>
+<button class="text-primary font-bold hover:underline flex items-center gap-1">
+                                Ler agora <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Story Card 4 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-[0px_8px_16px_rgba(244,144,151,0.15)] border border-primary-container/10 group hover:translate-y-[-8px] transition-all duration-300">
+<div class="h-56 overflow-hidden relative">
+<img alt="The Librarian Mouse" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A small mouse wearing a tiny wizard hat and holding a glowing toothpick staff, standing in front of a giant bookshelf in a library where books are flying through the air. Warm ambient lighting from candles, a cozy and mysterious library atmosphere. Soft textures, rich deep colors with bright magical sparks." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB__YR_B0_zV68y-Fq8QDsn_3Fyl5Fw7ecD7C-MWPT0Ij-fLuesZAE0x749yRPrByR8c1K6xlRoPjSYVgz2vwAEkQ8ZwzIqp1ogmfR-Ejvg0Dkiu6jFEpQAKf8-BUBAVmg-zzgQqeconF_WLhW0TZvI4AYxyKJqUj25hl4U58GV7bbaQHnkXsmHMe708n9ot-GKLjgX50CZDLOr-CyjJ6ZM-7s_yzux9Qlb_3gSmsmeo0kLFBsuU8-8FgsdAgkh-W3uVFs11eu1T2KA"/>
+<div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-secondary font-bold text-sm shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+                            4.5
+                        </div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-xs font-label-bold text-label-bold text-secondary uppercase tracking-wider">Mistério</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">O Ratinho da Biblioteca</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">Bernardo cuida dos livros mais antigos e descobre que as palavras podem ganhar vida à noite.</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-on-surface-variant/60 font-medium">#Aprendizado</span>
+<button class="text-primary font-bold hover:underline flex items-center gap-1">
+                                Ler agora <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Story Card 5 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-[0px_8px_16px_rgba(244,144,151,0.15)] border border-primary-container/10 group hover:translate-y-[-8px] transition-all duration-300">
+<div class="h-56 overflow-hidden relative">
+<img alt="Magic Garden" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A whimsical garden where the flowers are made of glowing glass and the trees have leaves that sparkle like diamonds. A young girl with a straw hat is painting the flowers with a magical brush that leaves trails of light. High-key lighting, soft textures, a dreamy and safe environment with cotton-candy sky colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjsyKPM1YIGKHtR9A4XQOHpcukgqExfvrYuO5aAxb_Wq6sexVZLqTABlPsb3N2a4K1UHZjtPLlVtmdN5TUP-wrXYddD6O5bKBDnLUnjWqXuTOFTIYUaltu5aXRU2UC6eMhvhN-tewxF5vuH_mKcQ4A6lgdUAnS5_AO-k_JBGcv_StgnKGgfOs4wpNNTWfJK_1O5p5H-jxCeBbPRsH1nf93qi9Y3KMwlyILpk_76NE8oObwfsNc4fnBkaTPGnhBZFtyZlKDa3OOE7j1"/>
+<div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-secondary font-bold text-sm shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+                            4.8
+                        </div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-xs font-label-bold text-label-bold text-secondary uppercase tracking-wider">Arte</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Cores do Amanhã</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">O que acontece quando as cores do mundo começam a desaparecer? Alice tem a solução!</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-on-surface-variant/60 font-medium">#Amizade</span>
+<button class="text-primary font-bold hover:underline flex items-center gap-1">
+                                Ler agora <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Story Card 6 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-[0px_8px_16px_rgba(244,144,151,0.15)] border border-primary-container/10 group hover:translate-y-[-8px] transition-all duration-300">
+<div class="h-56 overflow-hidden relative">
+<img alt="Robot Friend" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A fluffy robot that looks like a giant toasted marshmallow with friendly digital eyes, helping a group of children plant a garden. The robot is decorated with stickers and flowers. The sun is shining brightly, and the overall mood is joyful, safe, and helpful. Bright pastel palette and soft round shapes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPf0zDbNp9v0FfY85-K_N-iz4g36FWIExjWMMv5PGjUPOOQ79QF1dfE-okKvnTCfzICBF3fmpthDXE5PjZfrUbAhaZm7XvR3zSZ4yKwXf-sDPT_hXFJ2F6gbvObnq-mi_YqZBiGee7Nn5pGDrc74mA0eznRUpd81ftD3J8TalVab5LBahBhj3kj1vnjs6ilTtyTyzer60zxxhSNb7tt5ZDyGw9L_718P5FtxjfRoXoN-MMpIeOgF6jc_HJXCQglKs_ymkyhImAcAX-"/>
+<div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-secondary font-bold text-sm shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+                            4.6
+                        </div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-xs font-label-bold text-label-bold text-secondary uppercase tracking-wider">Tech</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Meu Amigo Robô</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">Bip-Bop é um robô feito de sonhos e metal reciclado que aprendeu a abraçar.</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-on-surface-variant/60 font-medium">#Futuro</span>
+<button class="text-primary font-bold hover:underline flex items-center gap-1">
+                                Ler agora <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Load More -->
+<div class="mt-16 flex justify-center">
+<button class="bg-white border-2 border-primary-container text-primary font-headline-md text-headline-md px-12 py-4 rounded-full hover:bg-primary-fixed transition-all flex items-center gap-2">
+<span class="material-symbols-outlined">expand_more</span>
+                    Ver mais histórias
+                </button>
+</div>
+</div>
+</main>
+<!-- Floating Action Button - Supressed on Discovery Detail but shown for Quick Action as per system -->
+<button class="fixed bottom-8 right-8 w-16 h-16 bg-tertiary-container text-on-tertiary-container rounded-full shadow-xl shadow-tertiary/20 flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-50">
+<span class="material-symbols-outlined text-3xl">auto_fix_high</span>
+</button>
+<script>
+        // Simple micro-interaction for active states and hover effects
+        document.querySelectorAll('button, a').forEach(el => {
+            el.addEventListener('mousedown', () => {
+                el.style.transform = 'scale(0.95)';
+            });
+            el.addEventListener('mouseup', () => {
+                el.style.transform = 'scale(1)';
+            });
+        });
+
+        // Search bar interaction
+        const searchInput = document.querySelector('input[type="text"]');
+        if(searchInput) {
+            searchInput.addEventListener('focus', () => {
+                searchInput.parentElement.classList.add('ring-2', 'ring-tertiary-container');
+            });
+            searchInput.addEventListener('blur', () => {
+                searchInput.parentElement.classList.remove('ring-2', 'ring-tertiary-container');
+            });
+        }
+    </script>
+</body></html>

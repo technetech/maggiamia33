@@ -1,0 +1,373 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="pt-br"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Magia &amp; Contos - Minha Biblioteca</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Quicksand:wght@500;600&amp;family=Nunito+Sans:wght@800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error-container": "#93000a",
+                    "surface": "#f8f9ff",
+                    "surface-container-high": "#e5e8f2",
+                    "primary-container": "#f49097",
+                    "on-surface-variant": "#544243",
+                    "on-primary-fixed-variant": "#792e36",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#754f8a",
+                    "on-primary": "#ffffff",
+                    "background": "#f8f9ff",
+                    "surface-container-low": "#f0f3fd",
+                    "inverse-primary": "#ffb2b6",
+                    "surface-container-highest": "#dfe2ec",
+                    "error-container": "#ffdad6",
+                    "on-primary-container": "#702730",
+                    "on-background": "#181c23",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-container": "#6d4781",
+                    "on-secondary-fixed": "#2d0841",
+                    "inverse-surface": "#2c3138",
+                    "tertiary-fixed": "#7af7e2",
+                    "surface-variant": "#dfe2ec",
+                    "surface-tint": "#96454c",
+                    "secondary-container": "#e9bcfe",
+                    "inverse-on-surface": "#edf0fa",
+                    "on-tertiary-container": "#004941",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#5adbc6",
+                    "error": "#ba1a1a",
+                    "secondary-fixed-dim": "#e3b6f8",
+                    "primary-fixed": "#ffdadb",
+                    "on-surface": "#181c23",
+                    "on-error": "#ffffff",
+                    "tertiary": "#006b5e",
+                    "primary": "#96454c",
+                    "outline": "#877273",
+                    "tertiary-container": "#39c0ad",
+                    "secondary-fixed": "#f5d9ff",
+                    "surface-dim": "#d7dae4",
+                    "primary-fixed-dim": "#ffb2b6",
+                    "on-tertiary-fixed": "#00201c",
+                    "outline-variant": "#d9c1c1",
+                    "surface-bright": "#f8f9ff",
+                    "on-primary-fixed": "#3f020e",
+                    "surface-container": "#ebeef8",
+                    "on-secondary-fixed-variant": "#5c3870",
+                    "on-tertiary-fixed-variant": "#005047"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "20px",
+                    "md": "24px",
+                    "base": "8px",
+                    "xs": "4px",
+                    "sm": "12px",
+                    "xl": "80px",
+                    "margin-desktop": "64px",
+                    "margin-mobile": "16px",
+                    "lg": "48px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "body-md": ["Quicksand"],
+                    "label-bold": ["Nunito Sans"],
+                    "story-text": ["Quicksand"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "body-lg": ["Quicksand"],
+                    "display-lg-mobile": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "500"}],
+                    "label-bold": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "800"}],
+                    "story-text": ["22px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-lg": ["20px", {"lineHeight": "30px", "fontWeight": "500"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: #f8f9ff;
+        }
+        /* Custom progress bar transition */
+        .magic-progress {
+            transition: width 1s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-[0px_8px_16px_rgba(244,144,151,0.15)]">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="auto_stories">auto_stories</span>
+<h1 class="font-headline-md text-headline-md text-primary dark:text-primary-container tracking-tight">Magia &amp; Contos</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200" href="/index.html">Início</a>
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim border-b-2 border-primary font-bold pb-1 hover:scale-105 transition-transform duration-200" href="/biblioteca.html">Biblioteca</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200" href="/descubrir.html">Maggia</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200" href="#">Categorias</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-surface-container-high transition-colors active:scale-95">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 rounded-full hover:bg-surface-container-high transition-colors active:scale-95">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="settings">settings</span>
+</button>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container shadow-sm">
+<img alt="Avatar do Usuário" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7ei7f_QawioJn9hAdDdWIsij1QAvEmMJCpVuNP3MHQRFeQu1p3EMGGbwIKzI5uvUreFBigD2z6xM4FGHiwgXBGUBYgOIZOOwwi95djy7EF9UX8aMZ59p_J7mVShewWkr5ttzlJz3YLGsPIdbnwgt_6LDDEAkVNAl1m6En2uiPs1SR4IB9jReJrRJFS6KzBW9pgxV8csyIDgWBc8dr1qBatLpetgeN34aFrNW4sG2K_JoKq4orUCRV_9bmlmW7kgTR1vDQp8gFQClV"/>
+</div>
+</div>
+</header>
+<!-- SideNavBar Shell -->
+<aside class="hidden lg:flex flex-col h-screen fixed left-0 top-0 pt-24 pb-8 space-y-4 bg-surface-container-low dark:bg-surface-container-highest w-64 rounded-r-lg shadow-md shadow-secondary/5 z-40">
+<div class="px-6 mb-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 bg-secondary-container rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary text-xl" data-icon="star">star</span>
+</div>
+<div>
+<p class="font-headline-md text-primary text-xl">Meu Mundo</p>
+<p class="font-label-bold text-label-bold text-on-surface-variant opacity-70">Continue lendo...</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1 px-2">
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-full px-4 py-3 mx-2 transition-colors active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-label-bold text-label-bold">Explorar</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-full px-4 py-3 mx-2 transition-colors active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="font-label-bold text-label-bold">Favoritos</span>
+</a>
+<a class="flex items-center gap-3 bg-secondary-container text-on-secondary-container rounded-full px-4 py-3 mx-2 transition-colors active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-label-bold text-label-bold">Histórico</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-full px-4 py-3 mx-2 transition-colors active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="military_tech">military_tech</span>
+<span class="font-label-bold text-label-bold">Desafios</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-full px-4 py-3 mx-2 transition-colors active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+<span class="font-label-bold text-label-bold">Perto de Mim</span>
+</a>
+</div>
+<div class="mt-auto px-4">
+<button class="w-full py-4 bg-primary text-on-primary font-label-bold text-label-bold rounded-full shadow-lg shadow-primary/20 flex items-center justify-center gap-2 hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+                Novo Conto
+            </button>
+</div>
+</aside>
+<!-- Main Canvas -->
+<main class="pt-24 lg:ml-64 min-h-screen px-margin-mobile md:px-margin-desktop pb-12">
+<!-- Search and Filters Section -->
+<section class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+<div>
+<h2 class="font-display-lg text-display-lg text-primary mb-2">Minha Biblioteca</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">Onde todas as suas aventuras mágicas são guardadas com carinho.</p>
+</div>
+<div class="flex flex-col gap-4 w-full md:w-auto">
+<!-- Search Bar -->
+<div class="relative group">
+<input class="w-full md:w-80 h-14 pl-12 pr-4 rounded-full bg-surface-container-lowest border-2 border-transparent focus:border-tertiary-container focus:ring-0 transition-all font-body-md text-on-surface placeholder:text-on-surface-variant/50 shadow-sm" placeholder="Procurar uma história..." type="text"/>
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant group-focus-within:text-tertiary" data-icon="search">search</span>
+</div>
+</div>
+</section>
+<!-- Tabs -->
+<div class="flex gap-4 mb-8 overflow-x-auto pb-2 scrollbar-hide">
+<button class="px-8 py-3 bg-primary-container text-on-primary-container font-label-bold text-label-bold rounded-full shadow-md shadow-primary/10 hover:scale-105 active:scale-95 transition-all">Todos</button>
+<button class="px-8 py-3 bg-surface-container-high text-on-surface-variant font-label-bold text-label-bold rounded-full hover:bg-secondary-container/30 transition-all">Lendo</button>
+<button class="px-8 py-3 bg-surface-container-high text-on-surface-variant font-label-bold text-label-bold rounded-full hover:bg-secondary-container/30 transition-all">Favoritos</button>
+</div>
+<!-- Library Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-gutter">
+<!-- Empty State Card / New Story -->
+<div class="group cursor-pointer flex flex-col items-center justify-center border-4 border-dashed border-primary-container/30 rounded-lg p-10 bg-surface-container-lowest hover:border-primary-container hover:bg-primary-container/5 transition-all duration-300 min-h-[400px]">
+<div class="w-20 h-20 rounded-full bg-primary-fixed flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="add">add</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary text-center mb-2">Novo Conto</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-center px-4">Crie sua própria aventura mágica hoje mesmo!</p>
+</div>
+<!-- Story Card 1 -->
+<article class="group bg-surface-container-lowest rounded-lg overflow-hidden border border-surface-container-high shadow-[0px_8px_16px_rgba(244,144,151,0.15)] hover:shadow-xl transition-all duration-300">
+<div class="relative h-64 overflow-hidden">
+<img alt="O Mistério do Bosque Dourado" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A magical storybook cover illustration featuring a golden enchanted forest at sunset, with glowing fairies dancing between ancient willow trees. The style is painterly and whimsical with soft pastels, vibrant yellows, and deep pinks, reflecting a dreamlike child-friendly atmosphere. Soft ambient lighting creates a feeling of warmth and wonder." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBlY2AwglHBxnU5Tlrnhncer2VVpvVWGsQD8IiMmQcePRT3eNVnfK-RaTDiRgQEplnI19ZNe7m-fn7DSFRd4G3mXAI2a-gyWu8hcBFKEZwR35TlprY3dhe6fR_Dq-qDo4tpAAfT0A4B0sknNW4-KU3HslYxYw30MJ-nnlCoiGgdYPLT7GoptNXs5yMm97QIU6y_6Pusg9ZkSAsESzhcNaD1b50COGQF9Mv-dGzC_57KazlSSmFT_K4WyNRxVY1S7FCZcXjgqflR6P3"/>
+<div class="absolute top-4 right-4 flex flex-col gap-2">
+<button class="w-10 h-10 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center text-primary shadow-sm active:scale-90 transition-transform">
+<span class="material-symbols-outlined fill-icon" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/60 to-transparent">
+<span class="px-3 py-1 bg-tertiary-container text-on-tertiary-container rounded-full font-label-bold text-[10px] uppercase tracking-wider">Aventura</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-1 group-hover:text-primary transition-colors">O Mistério do Bosque Dourado</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">Embarque com o coelho Bento em uma jornada para encontrar as luzes perdidas da floresta.</p>
+<div class="mb-6">
+<div class="flex justify-between items-center mb-2">
+<span class="font-label-bold text-label-bold text-secondary">75% Concluído</span>
+<span class="font-body-md text-sm text-on-surface-variant">Capítulo 8/10</span>
+</div>
+<div class="w-full h-3 bg-surface-container-high rounded-full overflow-hidden">
+<div class="magic-progress h-full bg-gradient-to-r from-secondary-container to-secondary rounded-full" style="width: 75%;"></div>
+</div>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary font-label-bold text-label-bold rounded-full flex items-center justify-center gap-2 hover:scale-102 active:scale-95 transition-all shadow-md shadow-primary/20">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+                        Continuar Lendo
+                    </button>
+</div>
+</article>
+<!-- Story Card 2 -->
+<article class="group bg-surface-container-lowest rounded-lg overflow-hidden border border-surface-container-high shadow-[0px_8px_16px_rgba(244,144,151,0.15)] hover:shadow-xl transition-all duration-300">
+<div class="relative h-64 overflow-hidden">
+<img alt="O Dragão das Nuvens" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A delightful digital illustration of a friendly dragon with turquoise scales and purple wings sitting on a fluffy white cloud. The background is a soft lavender sky filled with floating stars and a banana-yellow crescent moon. The style is modern, soft-tactile, and gentle, evoking a peaceful bedtime story feeling with rounded shapes and airy colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrRasI3tSgsrvfA8C3V_Ngunhw1bsm73nq1K8NqEvNzAL2c29aDCzMxbpqIIIdJ-utYIqUBFIjFywwTkE9P_J25jSq-VjQs5vg63jIjGv93237YO3TeVdOx1tI4B81YR3n9Jh8HLHkPQHrwc1JATmIWvtDRXdNfMBW0A1fQRQCTIYj2tSBDeXzseGB3Hp78ivO_waPvQOXEmR1yXluyUtZSzdFXNnOQU8T9pwMDc_1BL45cza38V26j4LxiwDoWvB-zKyGtxJpMUPi"/>
+<div class="absolute top-4 right-4 flex flex-col gap-2">
+<button class="w-10 h-10 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center text-primary shadow-sm active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/60 to-transparent">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full font-label-bold text-[10px] uppercase tracking-wider">Fantasia</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-1 group-hover:text-primary transition-colors">O Dragão das Nuvens</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">Pingo é um pequeno dragão que tem medo de fogo, mas adora soprar bolhas de sabão mágicas.</p>
+<div class="mb-6">
+<div class="flex justify-between items-center mb-2">
+<span class="font-label-bold text-label-bold text-secondary">30% Concluído</span>
+<span class="font-body-md text-sm text-on-surface-variant">Capítulo 3/10</span>
+</div>
+<div class="w-full h-3 bg-surface-container-high rounded-full overflow-hidden">
+<div class="magic-progress h-full bg-gradient-to-r from-secondary-container to-secondary rounded-full" style="width: 30%;"></div>
+</div>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary font-label-bold text-label-bold rounded-full flex items-center justify-center gap-2 hover:scale-102 active:scale-95 transition-all shadow-md shadow-primary/20">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+                        Continuar Lendo
+                    </button>
+</div>
+</article>
+<!-- Story Card 3 -->
+<article class="group bg-surface-container-lowest rounded-lg overflow-hidden border border-surface-container-high shadow-[0px_8px_16px_rgba(244,144,151,0.15)] hover:shadow-xl transition-all duration-300">
+<div class="relative h-64 overflow-hidden">
+<img alt="A Biblioteca que Voava" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A vibrant and colorful illustration of a magical library where books are flying like birds through the air. The shelves are made of twisted oak wood, and glowing lanterns shaped like stars hang from the ceiling. The palette is dominated by rich turquoise, deep pink, and sunny yellow. The mood is highly energetic, joyful, and full of magical discovery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuClnMfcES3usxbyodKknq1l86crQ1GcTXIP5rG1VhDHQv5Ol1m9U3z00hn0UG7uyErwyRHb6AwJggFskjedC9II9TH2gZ2nWyq_K-e3YU6a01gyvSuZY7le0mFGdC6Ga08ExnOfa75CdmRhhGKPbvxlokNtq7Qokvt0Hh7VEvWq2TTtGWk9OWPuPNzy_a2jAVbw-_KHFigBbvWVhehb6p_ttrb8f2FCtAa1rAG8qY7vXBiu2lV2PJ6jZCjp0fBu0obCI705HpQ9Hzt2"/>
+<div class="absolute top-4 right-4 flex flex-col gap-2">
+<button class="w-10 h-10 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center text-primary shadow-sm active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/60 to-transparent">
+<span class="px-3 py-1 bg-tertiary-container text-on-tertiary-container rounded-full font-label-bold text-[10px] uppercase tracking-wider">Mágico</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-1 group-hover:text-primary transition-colors">A Biblioteca que Voava</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">O que aconteceria se os seus livros favoritos ganhassem asas e te levassem para o céu?</p>
+<div class="mb-6">
+<div class="flex justify-between items-center mb-2">
+<span class="font-label-bold text-label-bold text-secondary">10% Concluído</span>
+<span class="font-body-md text-sm text-on-surface-variant">Capítulo 1/10</span>
+</div>
+<div class="w-full h-3 bg-surface-container-high rounded-full overflow-hidden">
+<div class="magic-progress h-full bg-gradient-to-r from-secondary-container to-secondary rounded-full" style="width: 10%;"></div>
+</div>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary font-label-bold text-label-bold rounded-full flex items-center justify-center gap-2 hover:scale-102 active:scale-95 transition-all shadow-md shadow-primary/20">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+                        Continuar Lendo
+                    </button>
+</div>
+</article>
+</div>
+</main>
+<!-- Navigation Shell Mobile (BottomNavBar) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-surface/90 backdrop-blur-md px-4 py-3 flex justify-around items-center z-50 rounded-t-lg shadow-[0px_-4px_16px_rgba(244,144,151,0.1)]">
+<button class="flex flex-col items-center gap-1 text-on-surface-variant transition-all">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[10px] font-label-bold">Início</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-primary transition-all">
+<span class="material-symbols-outlined fill-icon" data-icon="auto_stories" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="text-[10px] font-label-bold">Biblioteca</span>
+</button>
+<div class="-mt-8">
+<button class="w-14 h-14 bg-primary text-on-primary rounded-full shadow-lg flex items-center justify-center active:scale-90 transition-all">
+<span class="material-symbols-outlined text-2xl" data-icon="add">add</span>
+</button>
+</div>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant transition-all">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+<span class="text-[10px] font-label-bold">Maggia</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant transition-all">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[10px] font-label-bold">Perfil</span>
+</button>
+</nav>
+<script>
+        // Simple micro-interaction for heart buttons
+        document.querySelectorAll('button .material-symbols-outlined[data-icon="favorite"]').forEach(heart => {
+            heart.parentElement.addEventListener('click', function() {
+                const isFilled = this.querySelector('.material-symbols-outlined').style.fontVariationSettings.includes("'FILL' 1");
+                if (isFilled) {
+                    this.querySelector('.material-symbols-outlined').style.fontVariationSettings = "'FILL' 0";
+                    this.classList.remove('text-primary');
+                } else {
+                    this.querySelector('.material-symbols-outlined').style.fontVariationSettings = "'FILL' 1";
+                    this.classList.add('text-primary');
+                    // Add a little pop animation
+                    this.animate([
+                        { transform: 'scale(1)' },
+                        { transform: 'scale(1.3)' },
+                        { transform: 'scale(1)' }
+                    ], { duration: 300 });
+                }
+            });
+        });
+
+        // Search bar interaction
+        const searchInput = document.querySelector('input[type="text"]');
+        searchInput.addEventListener('input', (e) => {
+            // Future logic for filtering grid
+        });
+    </script>
+</body></html>
