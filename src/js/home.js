@@ -1,20 +1,19 @@
-import { auth, onAuthStateChanged, signOut } from './firebase-config.js';
+import { onAuthStateChanged, signOut } from './firebase-config.js';
 
 document.addEventListener('DOMContentLoaded', () => {
-    // Proteger ruta opcional (si Home requiere estar logueado)
-    onAuthStateChanged(auth, (user) => {
+    onAuthStateChanged(null, (user) => {
         if (!user) {
-            // window.location.href = '/'; // Descomentar si el home es privado
+            window.location.href = '/'; 
         } else {
-            console.log("Usuario logueado en Home:", user.email);
-            // Aquí podríamos mostrar la foto de perfil en el avatar
+            console.log("Mock Usuario logueado:", user.email);
         }
     });
 
+    // Botón de cerrar sesión (si decides agregar uno en el header luego)
     const logoutBtn = document.getElementById('logout-btn');
     if (logoutBtn) {
         logoutBtn.addEventListener('click', async () => {
-            await signOut(auth);
+            await signOut();
             window.location.href = '/';
         });
     }

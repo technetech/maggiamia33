@@ -1,32 +1,19 @@
-import { initializeApp } from "firebase/app";
-import { getAuth, GoogleAuthProvider, signInWithEmailAndPassword, createUserWithEmailAndPassword, signInWithPopup, onAuthStateChanged, signOut } from "firebase/auth";
-import { getFirestore, collection, addDoc, getDocs, query, where } from "firebase/firestore";
+// Archivo de configuración temporal (Modo de Prueba Local)
+// Hemos desactivado la conexión real a Firebase para que no tire errores de API KEY.
+// Cuando estés listo para conectar la base de datos real, volveremos a poner el código aquí.
 
-// TODO: Reemplaza esta configuración con la de tu proyecto de Firebase
-// Ve a la consola de Firebase -> Configuración del proyecto -> Mis aplicaciones
-const firebaseConfig = {
-  apiKey: "API_KEY_AQUI",
-  authDomain: "TU_PROYECTO.firebaseapp.com",
-  projectId: "TU_PROYECTO",
-  storageBucket: "TU_PROYECTO.appspot.com",
-  messagingSenderId: "SENDER_ID",
-  appId: "APP_ID"
+export const auth = null;
+export const db = null;
+export const googleProvider = null;
+
+// Simulamos la verificación de sesión usando el almacenamiento del navegador
+export const onAuthStateChanged = (authObj, callback) => {
+    const user = localStorage.getItem('mockUser');
+    // Si hay un usuario guardado, devolvemos un objeto de prueba, si no, nulo
+    callback(user ? { email: user, uid: 'test-uid-123' } : null);
 };
 
-const app = initializeApp(firebaseConfig);
-export const auth = getAuth(app);
-export const db = getFirestore(app);
-export const googleProvider = new GoogleAuthProvider();
-
-export { 
-    signInWithEmailAndPassword, 
-    createUserWithEmailAndPassword, 
-    signInWithPopup, 
-    onAuthStateChanged,
-    signOut,
-    collection,
-    addDoc,
-    getDocs,
-    query,
-    where
+// Simulamos cerrar sesión
+export const signOut = async () => {
+    localStorage.removeItem('mockUser');
 };
