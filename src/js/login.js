@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Comprobar si ya está logueado
     onAuthStateChanged(auth, (user) => {
         if (user) {
-            window.location.href = '/index.html'; // Redirigir si ya hay sesión
+            window.location.href = '/home.html'; // Redirigir si ya hay sesión
         }
     });
 

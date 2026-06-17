@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Proteger ruta
     onAuthStateChanged(auth, (user) => {
         if (!user) {
-            window.location.href = '/login.html';
+            window.location.href = '/';
         } else {
             loadUserStories(user.uid);
         }

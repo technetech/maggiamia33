@@ -1,37 +1,15 @@
 <!DOCTYPE html>
 
-<html class="light" lang="pt-br"><head>
+<html lang="pt-BR"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Magia & Contos - Início</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<title>Entrar - Magia & Cuentos</title>
+<!-- Google Fonts -->
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Quicksand:wght@500;600&family=Nunito+Sans:wght@800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&family=Quicksand:wght@100..900&display=swap" rel="stylesheet"/>
-<style>
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
-        }
-        .soft-shadow {
-            box-shadow: 0px 16px 32px rgba(244, 144, 151, 0.15);
-        }
-        .floating {
-            animation: floating 3s ease-in-out infinite;
-        }
-        @keyframes floating {
-            0% { transform: translateY(0px); }
-            50% { transform: translateY(-10px); }
-            100% { transform: translateY(0px); }
-        }
-        .squish:active {
-            transform: scale(0.95);
-            transition: transform 0.1s ease;
-        }
-        .lift:hover {
-            transform: translateY(-4px);
-            transition: transform 0.2s ease;
-        }
-    </style>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
@@ -113,223 +91,153 @@
                         "display-lg-mobile": ["Plus Jakarta Sans"]
                     },
                     "fontSize": {
-                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
-                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "500"}],
-                        "label-bold": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "800"}],
-                        "story-text": ["22px", {"lineHeight": "36px", "fontWeight": "600"}],
-                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
-                        "body-lg": ["20px", {"lineHeight": "30px", "fontWeight": "500"}],
-                        "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "800"}]
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "500" }],
+                        "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "800" }],
+                        "story-text": ["22px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "body-lg": ["20px", { "lineHeight": "30px", "fontWeight": "500" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "800" }]
                     }
-                }
-            }
+                },
+            },
         }
     </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background: radial-gradient(circle at top left, #f8f9ff 0%, #f0f3fd 100%);
+            min-height: 100vh;
+        }
+        .magical-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(1deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+        .sparkle-slow {
+            animation: sparkle 4s ease-in-out infinite;
+        }
+        @keyframes sparkle {
+            0%, 100% { opacity: 0.3; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+    </style>
 </head>
-<body class="bg-background text-on-background font-body-md overflow-x-hidden">
-<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-[0px_8px_16px_rgba(244,144,151,0.15)]" id="TopNavBar">
-<div class="flex items-center gap-8">
-<span class="font-headline-md text-headline-md text-primary dark:text-primary-container tracking-tight">Magia & Contos</span>
-<div class="hidden md:flex items-center gap-6">
-<a class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim border-b-2 border-primary font-bold pb-1" href="/index.html">Início</a>
-<a class="font-headline-md text-headline-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="/biblioteca.html">Biblioteca</a>
-<a class="font-headline-md text-headline-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="/descubrir.html">Maggia</a>
-<a class="font-headline-md text-headline-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Categorias</a>
+<body class="font-body-md text-on-surface flex items-center justify-center p-6">
+<!-- Atmospheric Decorations -->
+<div class="fixed top-20 left-20 text-tertiary-container sparkle-slow">
+<span class="material-symbols-outlined text-4xl">auto_awesome</span>
+</div>
+<div class="fixed bottom-20 right-20 text-secondary-container sparkle-slow" style="animation-delay: 2s;">
+<span class="material-symbols-outlined text-5xl">star</span>
+</div>
+<!-- Login Container -->
+<main class="w-full max-w-[1100px] grid lg:grid-cols-2 gap-12 items-center bg-surface-container-lowest/60 backdrop-blur-xl rounded-xl p-8 lg:p-16 shadow-[0px_16px_48px_rgba(244,144,151,0.1)] border border-white/50 relative overflow-hidden">
+<!-- Background Soft Glows -->
+<div class="absolute -top-24 -left-24 w-64 h-64 bg-primary-container/20 blur-[100px] rounded-full"></div>
+<div class="absolute -bottom-24 -right-24 w-64 h-64 bg-tertiary-container/20 blur-[100px] rounded-full"></div>
+<!-- Left Column: Illustration -->
+<div class="hidden lg:flex flex-col items-center justify-center text-center space-y-8 relative">
+<div class="magical-float">
+<img alt="Pequeno dragão lendo" class="w-full max-w-md drop-shadow-2xl rounded-lg" data-alt="A whimsical, 3D-styled digital illustration of a tiny, friendly emerald-green dragon sitting comfortably on a fluffy, oversized white cloud. The dragon is wearing small golden spectacles and is deeply absorbed in a glowing magical storybook that emits soft sparkles. The background is a dreamy pastel sky of soft pinks and purples, reflecting the magical and friendly brand identity of Magia & Cuentos. The lighting is warm and ethereal, creating a sense of safety, joy, and wonder for children." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZS_7d2OnUpaH4QUUqtgG4gw3Ll5FBjwA0itMC5iV26vVFXCc6-HCYYP_io_EUjPzAFEhcmpIIQIXFAC-nbG4fhvyyFUKkGdJ4r2h3_-cgPijCRxk2KT95eVKhkNwoXW_B6xz0Dty4hxaRJBdcTH3Mi8LivQOwMki9wCoqk4QWJtU1kYC_js9McNIdruG8KXCHOP3dTCDSov4RWMhJT0s2iITHGj4I1KeLOw6tNvLazlhLOg7H3Xtc8oibD8elo1uMjIafz_J4XSF1"/>
+</div>
+<div class="space-y-4">
+<h2 class="font-display-lg text-display-lg text-primary tracking-tight">Donde la magia comienza</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-sm mx-auto">
+                    Entra a tu mundo de cuentos y descubre aventuras increíbles en cada página.
+                </p>
 </div>
 </div>
-<div class="flex items-center gap-4">
-<button class="material-symbols-outlined text-primary p-2 hover:scale-105 transition-transform active:scale-95" data-icon="notifications">notifications</button>
-<button class="material-symbols-outlined text-primary p-2 hover:scale-105 transition-transform active:scale-95" data-icon="settings">settings</button>
-<div class="w-10 h-10 rounded-full bg-primary-container overflow-hidden border-2 border-white">
-<img alt="Avatar do Usuário" data-alt="A professional and friendly portrait of a young woman with a warm smile, wearing modern casual attire. The photograph is taken in a soft-lit studio environment with a clean, minimalist background that uses a palette of soft pastels like lavender and cream. The image style is bright and high-key, conveying a sense of reliability and joy suitable for a child-friendly application's user profile." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrMI5t3oIfET_vo4jWn0ZiB3ky_yISlXIfkFIuz7P_uItZ3wVzjtvnQOTx0UyiaHcTvq3VpuAbs7ZTUIN6Wh_YsTXuduNidq9wnUFCbkAEmkCgHCoDgAPaozUuIPaSXy1b1l57Q7fUd6M3859u9n_XHTaWJc49gkPYCqTXnFV3oCMEQuvshRHnHddtJgKxGI83EYLStzc_HweA6xfQk4C0QLbFzXc6TqA4GIC0qMDptGwKCg_UQOegKTlqexkvdsjeRvnJRPj-blni"/>
+<!-- Right Column: Login Form -->
+<div class="flex flex-col space-y-8">
+<header class="space-y-2 lg:text-left text-center">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary tracking-tight">
+                    ¡Bienvenido(a) de vuelta!
+                </h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Elige cómo deseas acceder a tu biblioteca mágica.
+                </p>
+</header>
+<div class="space-y-6">
+<!-- Google Login Button -->
+<button id="google-login-btn" class="w-full flex items-center justify-center gap-4 bg-surface-container-lowest border-2 border-surface-container-high py-4 px-6 rounded-full font-label-bold text-label-bold text-on-surface-variant hover:bg-surface-container-low hover:border-primary-container/30 transition-all duration-300 active:scale-95 shadow-sm group">
+<svg class="w-6 h-6 group-hover:scale-110 transition-transform" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path>
+</svg>
+                    Continuar con Google
+                </button>
+<div class="flex items-center gap-4 py-2">
+<div class="h-[1px] bg-outline-variant flex-grow"></div>
+<span class="font-label-bold text-label-bold text-outline uppercase tracking-widest text-[10px]">o con e-mail</span>
+<div class="h-[1px] bg-outline-variant flex-grow"></div>
+</div>
+<!-- Email Form -->
+<form id="login-form" class="space-y-4">
+<div class="space-y-1.5">
+<label class="font-label-bold text-label-bold text-on-surface-variant ml-4" for="email">Tu correo</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-5 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-tertiary transition-colors">mail</span>
+<input class="w-full pl-14 pr-6 py-4 bg-surface-container-low border-none rounded-full focus:ring-4 focus:ring-tertiary-container/30 transition-all font-body-md text-body-md placeholder:text-outline" id="email" placeholder="exemplo@magia.com" type="email"/>
 </div>
 </div>
-</nav>
-<main class="pt-24 pb-20">
-<section class="relative w-full h-[600px] flex items-center px-margin-mobile md:px-margin-desktop overflow-hidden mb-lg" id="Hero">
-<div class="absolute inset-0 z-0">
-<img class="w-full h-full object-cover" data-alt="A breathtaking and magical landscape featuring floating islands with cascading waterfalls under a twilight sky filled with sparkling stars and a large, glowing crescent moon. The scene is rendered in a soft-tactile, modern digital art style with a color palette of deep violets, soft pinks, and turquoise accents. Luscious, stylized flora with organic shapes covers the land, creating a sense of wonder, safety, and ethereal beauty." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFh2Sc_sqY0MOS7gIXcE-dov6zyO8UE61B7AJGQ3NSB-cIQfGoqvmwV4UEAs7o0wVkBPORoArSOgST7rCEapBFmSxE1KMxETgY_bNIFml9GPVMKeANgWeTYn1m-5Jy7yieCeFZxSVDzbQz7woMLeZylzr2YXPz6clif09FqsiE7tuq9FJa3s9qdTsmoLcn3DohksggIfWLoKMvmsLwjjUQSj6oN1MnoAP68trwQaXczcIQFrq_Yu6dGpp6UpQZYpNNbFKfB1Yvkf9o"/>
-<div class="absolute inset-0 bg-gradient-to-r from-surface/80 via-surface/40 to-transparent"></div>
-</div>
-<div class="relative z-10 max-w-2xl">
-<h1 class="font-display-lg text-display-lg text-primary mb-4 leading-tight">Onde a imaginação se torna realidade.</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg">Embarque em jornadas mágicas, aprenda lições valiosas e descubra mundos novos todas as noites com Magia & Contos.</p>
-<button class="bg-primary-container text-on-primary-container px-lg py-md rounded-full font-headline-md text-headline-md flex items-center gap-3 lift squish shadow-lg">
-<span>Começar Jornada</span>
-<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+<div class="space-y-1.5">
+<label class="font-label-bold text-label-bold text-on-surface-variant ml-4" for="password">Tu contraseña mágica</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-5 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-tertiary transition-colors">lock</span>
+<input class="w-full pl-14 pr-14 py-4 bg-surface-container-low border-none rounded-full focus:ring-4 focus:ring-tertiary-container/30 transition-all font-body-md text-body-md placeholder:text-outline" id="password" placeholder="••••••••" type="password"/>
+<button class="absolute right-5 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined">visibility</span>
 </button>
 </div>
-</section>
-<section class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop mb-xl">
-<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
-<div class="group relative bg-primary-container/20 rounded-xl p-lg flex items-center justify-between overflow-hidden border-2 border-primary-container/30 lift cursor-pointer">
-<div class="relative z-10">
-<h2 class="font-display-lg text-headline-md text-on-primary-container mb-2">Maggia</h2>
-<p class="font-body-md text-on-surface-variant max-w-[200px]">Crie histórias únicas usando inteligência mágica.</p>
-<div class="mt-6 w-12 h-12 bg-primary-container rounded-full flex items-center justify-center text-white">
-<span class="material-symbols-outlined" data-icon="sparkles" data-weight="fill">spark</span>
 </div>
+<div class="flex justify-end px-2">
+<a class="font-label-bold text-label-bold text-secondary hover:text-primary transition-colors text-xs" href="#">¿Olvidaste la contraseña?</a>
 </div>
-<div class="absolute -right-8 -bottom-8 opacity-20 group-hover:scale-110 transition-transform duration-500">
-<span class="material-symbols-outlined text-[180px]" data-icon="auto_awesome">auto_awesome</span>
+<button class="w-full bg-primary py-4 rounded-full font-label-bold text-label-bold text-on-primary shadow-lg shadow-primary/20 hover:bg-primary/90 hover:-translate-y-1 active:scale-95 transition-all duration-200">
+                        Entrar a la Magia
+                    </button>
+</form>
 </div>
-</div>
-<div class="group relative bg-tertiary-container/20 rounded-xl p-lg flex items-center justify-between overflow-hidden border-2 border-tertiary-container/30 lift cursor-pointer">
-<div class="relative z-10">
-<h2 class="font-display-lg text-headline-md text-on-tertiary-container mb-2">Biblioteca</h2>
-<p class="font-body-md text-on-surface-variant max-w-[200px]">Explore nossa coleção de contos encantados.</p>
-<div class="mt-6 w-12 h-12 bg-tertiary-container rounded-full flex items-center justify-center text-white">
-<span class="material-symbols-outlined" data-icon="menu_book" data-weight="fill">menu_book</span>
-</div>
-</div>
-<div class="absolute -right-8 -bottom-8 opacity-20 group-hover:scale-110 transition-transform duration-500">
-<span class="material-symbols-outlined text-[180px]" data-icon="library_books">library_books</span>
-</div>
-</div>
-</div>
-</section>
-<section class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop mb-xl">
-<div class="flex justify-between items-end mb-md">
-<div>
-<h3 class="font-headline-md text-headline-md text-primary mb-1">Recomendado para Você</h3>
-<p class="font-body-md text-on-surface-variant">Baseado nas suas leituras favoritas</p>
-</div>
-<button class="font-label-bold text-label-bold text-secondary flex items-center gap-1 hover:underline">
-                    Ver Todos
-                    <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
-</button>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
-<div class="bg-white rounded-lg overflow-hidden soft-shadow border border-surface-variant/50 group lift">
-<div class="h-48 overflow-hidden">
-<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="An illustration of a small, glowing forest spirit shaped like a friendly fox wandering through a woods of oversized mushrooms and luminescent plants. The lighting is soft and magical, using a blend of warm banana cream and cool turquoise tones. The art style is modern soft-tactile, with generous rounded shapes and a sense of gentle movement and playfulness." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRdsIKEHdWFqx0Cl3XGnqe_uxYAG19-1g37o2E9IhEEgJC5WrLl4vRne86vmxlIYBxk5F2OAabh06gvP2L7poTWe_b2UAb9x11QYDWM-_WfYNfa13KmEhxhT7vOk5r7mJynF3fG4ySL4A5aucBF82L4lO3dm66KzG65UJsNBHSLuWyk3R8TerZnhRbggbadqW16aLCXi0NMWyivmb9fgWr4q0U3q0TruhtB5BbXMtLd4_VYSXWQ1GVlpMxLSEZEa6RAH-jjO5dTO8U"/>
-</div>
-<div class="p-md">
-<span class="bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full text-[12px] font-label-bold mb-3 inline-block">Fantasia</span>
-<h4 class="font-headline-md text-body-lg text-on-background mb-2">A Raposa de Cristal</h4>
-<div class="flex items-center gap-2 mb-4">
-<div class="flex-1 h-2 bg-surface-container rounded-full overflow-hidden">
-<div class="w-2/3 h-full bg-gradient-to-r from-secondary to-tertiary-container"></div>
-</div>
-<span class="text-[12px] font-label-bold text-on-surface-variant">65% lido</span>
-</div>
-<button class="w-full py-sm bg-surface-container-low text-primary rounded-full font-label-bold hover:bg-primary-container hover:text-white transition-colors squish">Continuar Leitura</button>
-</div>
-</div>
-<div class="bg-white rounded-lg overflow-hidden soft-shadow border border-surface-variant/50 group lift">
-<div class="h-48 overflow-hidden">
-<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A magical garden where flowers are as tall as trees, blooming in vibrant shades of cotton candy pink and turquoise. A small wooden library house is nestled among the petals, with tiny stairs leading to its door. The atmosphere is sunny and joyous, with high-key lighting and a soft-focus background that enhances the dreamy, airy aesthetic of the children's story world." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvoBryU5Nog4Akoh6g2w8Z3_3__O0v2t384Yr6v3xzgRt1H96FI_M8BVlPZPdYhBXBAM1fEcYCLnz_frnZe9CWsR1QyMA26WQg2Hku-eQv_QbI-2CMCncMiv9KACPuMK2gyBaKormCoIHg3eDLHdeWm3JdlFs4myHqeJ2L6pmlhyScX5Ch5Qz9SXZ0fj-H9NoUFBnDtW6qAtuyM3ASPOS1jaXvrhSu9D8I6UFAT6iSVl_DUcx6GVgZewE7KcNaI3oeD990Fjwk5kTp"/>
-</div>
-<div class="p-md">
-<span class="bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full text-[12px] font-label-bold mb-3 inline-block">Natureza</span>
-<h4 class="font-headline-md text-body-lg text-on-background mb-2">O Segredo das Flores</h4>
-<div class="flex items-center gap-2 mb-4 text-on-surface-variant">
-<span class="material-symbols-outlined text-[18px]" data-icon="schedule">schedule</span>
-<span class="font-body-md text-sm">12 min de leitura</span>
-</div>
-<button class="w-full py-sm bg-primary-container text-white rounded-full font-label-bold hover:bg-primary transition-colors shadow-md squish">Ler Agora</button>
-</div>
-</div>
-<div class="bg-white rounded-lg overflow-hidden soft-shadow border border-surface-variant/50 group lift">
-<div class="h-48 overflow-hidden">
-<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A friendly blue dragon soaring through a sky filled with cotton-like clouds and floating constellations. The dragon has large, expressive eyes and a gentle smile, looking down at a world below that resembles a colorful patchwork quilt. The color palette is dominated by airy blues, lavender, and sparkling yellow accents, creating a calm yet adventurous mood suitable for a child's bedtime story." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7B-9-9D1NoCHdnyYx2H2qJrSVZkq_OpBhAwGjR8WOijnK_X7Z475DbCHfc2_MDQzFJgT5lPKhnn_txtjJNGK4L22mj7n-SMhFW8NBv4nnZsej_IZSThOoDJUwSswQzYSxGa8f0jZQ7_h_KqpIjdJLCIB61SCUsmgicAaw-xurJMlH1jaKDn05VMmI8ch6vsaLA6r6z5PuDhSDE_PAKWH4rDVs2aTef88AZ8PQt348xuBUizAUAVHrU5XOjp9764qVFGJwq2dIfeVE"/>
-</div>
-<div class="p-md">
-<span class="bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full text-[12px] font-label-bold mb-3 inline-block">Aventura</span>
-<h4 class="font-headline-md text-body-lg text-on-background mb-2">O Dragão das Nuvens</h4>
-<div class="flex items-center gap-2 mb-4 text-on-surface-variant">
-<span class="material-symbols-outlined text-[18px]" data-icon="schedule">schedule</span>
-<span class="font-body-md text-sm">8 min de leitura</span>
-</div>
-<button class="w-full py-sm bg-primary-container text-white rounded-full font-label-bold hover:bg-primary transition-colors shadow-md squish">Ler Agora</button>
-</div>
-</div>
-</div>
-</section>
-</main>
-<div class="fixed bottom-margin-desktop right-margin-desktop z-40">
-<button class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center shadow-xl hover:scale-110 active:scale-95 transition-all group relative">
-<span class="material-symbols-outlined text-3xl" data-icon="add">add</span>
-<span class="absolute right-20 bg-white px-4 py-2 rounded-lg text-primary font-label-bold shadow-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">Novo Conto</span>
-</button>
-</div>
-<aside class="hidden lg:flex flex-col h-screen fixed left-0 top-0 pt-24 pb-8 space-y-4 bg-surface-container-low dark:bg-surface-container-highest w-64 rounded-r-lg shadow-md shadow-secondary/5 z-40 transform -translate-x-[240px] hover:translate-x-0 transition-transform duration-300" id="SideNavBar">
-<div class="px-6 mb-6">
-<div class="flex items-center gap-3 mb-4">
-<div class="w-10 h-10 bg-secondary-container rounded-full flex items-center justify-center text-on-secondary-container floating">
-<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
-</div>
-<div>
-<h5 class="font-label-bold text-on-background">Meu Mundo</h5>
-<p class="text-[12px] text-on-surface-variant">Continue lendo...</p>
-</div>
-</div>
-</div>
-<nav class="flex flex-col gap-1 px-2">
-<a class="flex items-center gap-3 bg-secondary-container text-on-secondary-container rounded-full px-4 py-3" href="#">
-<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
-<span class="font-label-bold">Explorar</span>
-</a>
-<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-full px-4 py-3 transition-colors" href="#">
-<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
-<span class="font-label-bold">Favoritos</span>
-</a>
-<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-full px-4 py-3 transition-colors" href="#">
-<span class="material-symbols-outlined" data-icon="history">history</span>
-<span class="font-label-bold">Histórico</span>
-</a>
-<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-full px-4 py-3 transition-colors" href="#">
-<span class="material-symbols-outlined" data-icon="military_tech">military_tech</span>
-<span class="font-label-bold">Desafios</span>
-</a>
-<a class="flex items-center gap-3 text-on-surface-variant hover:bg-surface-container-high rounded-full px-4 py-3 transition-colors" href="#">
-<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
-<span class="font-label-bold">Perto de Mim</span>
-</a>
-</nav>
-<div class="mt-auto px-4">
-<button class="w-full py-3 bg-primary text-white rounded-full font-label-bold shadow-md hover:bg-primary-container transition-colors squish">Novo Conto</button>
-</div>
-</aside>
-<footer class="bg-surface-container-lowest border-t border-surface-variant/30 py-12 px-margin-mobile md:px-margin-desktop">
-<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-lg">
-<div class="col-span-1 md:col-span-2">
-<span class="font-headline-md text-headline-md text-primary mb-4 block">Magia & Contos</span>
-<p class="font-body-md text-on-surface-variant max-w-sm">Criando memórias mágicas através da leitura e tecnologia. Seguro para crianças, amado por pais.</p>
-</div>
-<div>
-<h6 class="font-label-bold text-on-background mb-4 uppercase">Explorar</h6>
-<ul class="space-y-2 text-on-surface-variant font-body-md">
-<li><a class="hover:text-primary" href="#">Mundos</a></li>
-<li><a class="hover:text-primary" href="#">Personagens</a></li>
-<li><a class="hover:text-primary" href="#">Audiolivros</a></li>
-</ul>
-</div>
-<div>
-<h6 class="font-label-bold text-on-background mb-4 uppercase">Suporte</h6>
-<ul class="space-y-2 text-on-surface-variant font-body-md">
-<li><a class="hover:text-primary" href="#">Privacidade</a></li>
-<li><a class="hover:text-primary" href="#">Termos de Uso</a></li>
-<li><a class="hover:text-primary" href="#">Para Pais</a></li>
-</ul>
-</div>
-</div>
-<div class="max-w-[1200px] mx-auto border-t border-surface-variant/30 mt-12 pt-8 text-center text-on-surface-variant text-sm">
-            © 2024 Magia & Contos. Feito com amor e pó de pirlimpimpim.
-        </div>
+<footer class="text-center pt-4">
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    ¿Aún no tienes cuenta? 
+                    <a class="font-label-bold text-label-bold text-tertiary hover:underline decoration-2 underline-offset-4" href="#">Crear mi Mundo</a>
+</p>
 </footer>
+</div>
+</main>
+<!-- Floating UI Feedback Element (Micro-interaction) -->
+<div class="fixed pointer-events-none w-64 h-64 bg-primary-container/10 blur-[60px] rounded-full z-[-1] transition-transform duration-300 ease-out" id="cursor-glow"></div>
 <script>
-        document.querySelectorAll('.squish').forEach(button => {
-            button.addEventListener('mousedown', () => {
-                button.classList.add('scale-95');
+        // Micro-interaction: Subtle glow following mouse
+        const glow = document.getElementById('cursor-glow');
+        document.addEventListener('mousemove', (e) => {
+            const x = e.clientX - 128;
+            const y = e.clientY - 128;
+            glow.style.transform = `translate(${x}px, ${y}px)`;
+        });
+
+        // Whimsical Squish effect on buttons
+        const buttons = document.querySelectorAll('button');
+        buttons.forEach(btn => {
+            btn.addEventListener('mousedown', () => {
+                btn.style.transform = 'scale(0.95)';
             });
-            button.addEventListener('mouseup', () => {
-                button.classList.remove('scale-95');
+            btn.addEventListener('mouseup', () => {
+                btn.style.transform = '';
             });
-            button.addEventListener('mouseleave', () => {
-                button.classList.remove('scale-95');
+            btn.addEventListener('mouseleave', () => {
+                btn.style.transform = '';
             });
         });
     </script>
-    <script type="module" src="./src/js/home.js"></script>
+    <script type="module" src="./src/js/login.js"></script>
 </body></html>

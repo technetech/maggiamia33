@@ -6,7 +6,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(__dirname, 'index.html'),
-        login: resolve(__dirname, 'login.html'),
+        home: resolve(__dirname, 'home.html'),
         biblioteca: resolve(__dirname, 'biblioteca.html'),
         descubrir: resolve(__dirname, 'descubrir.html'),
       },

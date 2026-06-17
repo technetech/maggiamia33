@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Proteger ruta opcional (si Home requiere estar logueado)
     onAuthStateChanged(auth, (user) => {
         if (!user) {
-            // window.location.href = '/login.html'; // Descomentar si el home es privado
+            // window.location.href = '/'; // Descomentar si el home es privado
         } else {
             console.log("Usuario logueado en Home:", user.email);
             // Aquí podríamos mostrar la foto de perfil en el avatar
@@ -15,7 +15,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (logoutBtn) {
         logoutBtn.addEventListener('click', async () => {
             await signOut(auth);
-            window.location.href = '/login.html';
+            window.location.href = '/';
         });
     }
 });
